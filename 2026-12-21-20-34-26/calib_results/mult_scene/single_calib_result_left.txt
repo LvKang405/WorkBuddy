@@ -1,0 +1,18 @@
+# FAST-LIVO2 calibration format
+cam_model: Pinhole
+cam_width: 640
+cam_height: 480
+scale: 1.0
+cam_fx: 618.62
+cam_fy: 617.251
+cam_cx: 344.801
+cam_cy: 253.277
+cam_d0: 0
+cam_d1: 0
+cam_d2: 0
+cam_d3: 0
+
+Rcl: [ -0.010003,  -0.999947,  -0.002516,
+       -0.098812,   0.003492,  -0.995100,
+        0.995056,  -0.009705,  -0.098842]
+Pcl: [ -0.012526,  -0.034197,  -0.000699]

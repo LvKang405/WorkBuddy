@@ -1,0 +1,44 @@
+# FAST-Calib2 configuration template for user RGB camera + LiDAR extrinsic only.
+# Copy to WSL /root/qr_params_my_cam.yaml and edit the marked items.
+
+# Camera intrinsics (from F:\Data\Lite3\merged_png, all 218 images, RMS 3.4493 px)
+# For the higher-accuracy version (115 filtered views, RMS 0.666 px), replace with
+# calib_results/intrinsics_merged_png.yaml instead.
+  camera_width: 640
+  camera_height: 480
+  fx: 532.906453655440373
+  fy: 531.435434277439185
+  cx: 340.956311342715878
+  cy: 257.545884806841741
+  k1: 0.063919446399502
+  k2: -0.203274550729174
+  p1: 0.004270065157172
+  p2: 0.009357769412898
+
+# Calibration target parameters (official default values; EDIT TO YOUR MEASURED BOARD)
+  marker_size: 0.20
+  delta_width_qr_center: 0.55
+  delta_height_qr_center: 0.35
+  delta_width_circles: 0.5
+  delta_height_circles: 0.4
+  circle_radius: 0.12
+  annulus_half_width: 0.025
+  board_width: 1.4
+  board_height: 1.0
+  board_roi_margin: 0.08
+  board_roi_depth: 0.12
+  auto_roi_voxel_leaf: 0.01
+  annulus_voxel_leaf: 0.005
+  auto_roi_geometry_max_error: 0.10
+
+  use_auto_lidar_roi: true
+
+# Input (EDIT the topic, mounting axes, and file paths)
+  lidar_forward_axis: "+x"
+  lidar_up_axis: "+z"
+  lidar_topic: "/livox/lidar"
+  bag_path: "$(find fast_calib)/calib_data/my_cam_lidar/mid.bag"
+  image_path: "$(find fast_calib)/calib_data/my_cam_lidar/mid.bmp"
+
+# Output
+  output_path: "$(find fast_calib)/output"

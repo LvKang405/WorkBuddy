@@ -1,0 +1,43 @@
+# FAST-Calib2 config for F:\Data\Lite3\FastCalib2\calib_bag2
+# Camera intrinsics: from camera_pinhole.yaml (115 filtered views, RMS 0.666 px)
+# Target geometry: official FAST-Calib2 default values - EDIT TO YOUR MEASURED BOARD
+
+# Camera intrinsics
+  camera_width: 640
+  camera_height: 480
+  fx: 618.619593123669688
+  fy: 617.250962291309975
+  cx: 344.800979783922116
+  cy: 253.277120558943892
+  k1: 0.160903677846451
+  k2: -0.368804730932740
+  p1: 0.004150423705141
+  p2: 0.007752197358657
+
+# Calibration target parameters (official defaults; replace with measured values)
+  marker_size: 0.20
+  delta_width_qr_center: 0.55
+  delta_height_qr_center: 0.35
+  delta_width_circles: 0.5
+  delta_height_circles: 0.4
+  circle_radius: 0.12
+  annulus_half_width: 0.025
+  board_width: 1.4
+  board_height: 1.0
+  board_roi_margin: 0.08
+  board_roi_depth: 0.12
+  auto_roi_voxel_leaf: 0.01
+  annulus_voxel_leaf: 0.005
+  auto_roi_geometry_max_error: 0.10
+
+  use_auto_lidar_roi: true
+
+# Input
+  lidar_forward_axis: "+x"
+  lidar_up_axis: "+z"
+  lidar_topic: "/livox/lidar"
+  bag_path: "$(find fast_calib)/calib_data/my_cam_lidar/mid_10s.bag"
+  image_path: "$(find fast_calib)/calib_data/my_cam_lidar/mid.png"
+
+# Output
+  output_path: "$(find fast_calib)/output"

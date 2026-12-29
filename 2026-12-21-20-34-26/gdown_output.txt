@@ -1,0 +1,157 @@
+Using cookies from C:\Users\Administrator\.cache/gdown/cookies.txt
+Retrieving folder contents
+Retrieving folder contents completed
+Building directory structure
+Building directory structure completed
+Failed to download calib_data_map\avia\left.bag: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1hIe9__ZgrLfUUcxcPi8B1qx83NNqZ3pl
+
+but Gdown can't. Please check connections and permissions.
+Failed to download calib_data_map\avia\left.bmp: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=16keMIbqp6Y7slPneErzUvb9uzmPrjTEx
+
+but Gdown can't. Please check connections and permissions.
+Failed to download calib_data_map\avia\mid.bag: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1Il3HcLERfItfs4KACzU4lFJ3Tt5BccNp
+
+but Gdown can't. Please check connections and permissions.
+Failed to download calib_data_map\avia\mid.bmp: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1VDEa-Lg2AydE5hVppX7e1dRWe8cOnz6o
+
+but Gdown can't. Please check connections and permissions.
+Downloading...
+From: https://drive.google.com/uc?id=1zz4PKS_tmlXltW9NgpFpRzYGcM4vEAya
+To: C:\Users\Administrator\WorkBuddy\2026-12-21-20-34-26\calib_data_map\avia\qr_params.yaml
+Retrieving folder 1EE66CZ4dpRy6j5H2uCIvGww-zpFHWgM8 avia
+Processing file 1hIe9__ZgrLfUUcxcPi8B1qx83NNqZ3pl left.bag
+Processing file 16keMIbqp6Y7slPneErzUvb9uzmPrjTEx left.bmp
+Processing file 1Il3HcLERfItfs4KACzU4lFJ3Tt5BccNp mid.bag
+Processing file 1VDEa-Lg2AydE5hVppX7e1dRWe8cOnz6o mid.bmp
+Processing file 1zz4PKS_tmlXltW9NgpFpRzYGcM4vEAya qr_params.yaml
+Processing file 1qlNeXzPoSY7AcS6k8kjshuV2sf4hBuCo right.bag
+Processing file 1g0NbMePAAvaadN9wrmOl59JcI2Fji4xB right.bmp
+Retrieving folder 1zvW8tMqowGy0aZGCzdHcF7iGL5TUzaj0 hesai-jt128
+Processing file 10bpELlkUCM8jq7XGQAgpTDTgofH17cpp left.bag
+Processing file 1gO02-TxpZ-Mk9VfzcCNQVP7Oe5IFpV92 mid.bag
+Processing file 1aQF5HhjtHIsVhLxBbfcl1TNbiJMHXDfl right.bag
+  0%|          | 0.00/2.47k [00:00<?, ?B/s]100%|██████████| 2.47k/2.47k [00:00<00:00, 16.1MB/s]
+Failed to download calib_data_map\avia\right.bag: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1qlNeXzPoSY7AcS6k8kjshuV2sf4hBuCo
+
+but Gdown can't. Please check connections and permissions.
+Failed to download calib_data_map\avia\right.bmp: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1g0NbMePAAvaadN9wrmOl59JcI2Fji4xB
+
+but Gdown can't. Please check connections and permissions.
+Failed to download calib_data_map\hesai-jt128\left.bag: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=10bpELlkUCM8jq7XGQAgpTDTgofH17cpp
+
+but Gdown can't. Please check connections and permissions.
+Failed to download calib_data_map\hesai-jt128\mid.bag: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1gO02-TxpZ-Mk9VfzcCNQVP7Oe5IFpV92
+
+but Gdown can't. Please check connections and permissions.
+Failed to download calib_data_map\hesai-jt128\right.bag: Failed to retrieve file url:
+
+	Too many users have viewed or downloaded this file recently. Please
+	try accessing the file again later. If the file you are trying to
+	access is particularly large or is shared with many people, it may
+	take up to 24 hours to be able to view or download the file. If you
+	still can't access a file after 24 hours, contact your domain
+	administrator.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1aQF5HhjtHIsVhLxBbfcl1TNbiJMHXDfl
+
+but Gdown can't. Please check connections and permissions.
+Failed to download the following files:
+- calib_data_map\avia\left.bag
+- calib_data_map\avia\left.bmp
+- calib_data_map\avia\mid.bag
+- calib_data_map\avia\mid.bmp
+- calib_data_map\avia\right.bag
+- calib_data_map\avia\right.bmp
+- calib_data_map\hesai-jt128\left.bag
+- calib_data_map\hesai-jt128\mid.bag
+- calib_data_map\hesai-jt128\right.bag
